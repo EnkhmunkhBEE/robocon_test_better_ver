@@ -1,0 +1,19 @@
+path: C:/Users/DELL.DESKTOP-PTQ10MO/Desktop/robocon_test/test1/dataset
+train: images/train
+val: images/val
+names:
+  0: img1
+  1: img2
+  2: img3
+  3: img4
+  4: img5
+  5: img6
+  6: img7
+  7: img8
+  8: img9
+  9: img10
+  10: img11
+  11: img12
+  12: img13
+  13: img14
+  14: img15
